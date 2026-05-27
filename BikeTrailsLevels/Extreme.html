@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Metamorphous&family=Red+Rose:wght@300..700&display=swap" rel="stylesheet">
+        <link href="../styles/gen.css" rel="stylesheet">
+        <link href="../styles/biketrails.css" rel="stylesheet">
+        <title>Bike Trails – Extreme</title>
+    </head>
+    <body>
+
+        <header>
+            <div class="leftsec">
+                <img class="logo" src="../imgz/logo.png" alt="Bike King Borders logo">
+            </div>
+            <div class="midsec">
+                <p class="head">BIKE KING BORDERS</p>
+            </div>
+            <div class="rytsec">
+                <img class="shopping-icon" src="../imgz/icons/shopping-bag.png" alt="Cart">
+                <input class="searchbar" type="text" placeholder="Search">
+                <img class="search-icon" src="../imgz/icons/search.png" alt="Search">
+            </div>
+        </header>
+
+        <nav>
+            <ul class="nav-bar">
+                <li><a href="../index.html">Homepage</a></li>
+                <li><a href="../Bikes.html">All Bikes</a></li>
+                <li><a href="../KidsBikes.html">Kids Bikes</a></li>
+                <li><a href="../Accessories.html">Accessories</a></li>
+                <li><a href="../Components.html">Components</a></li>
+                <li><a href="../Servicing.html">Servicing</a></li>
+                <li class="dropdown">
+                    <a href="../BikeTrails.html" class="active-nav">Bike Trails</a>
+                    <div class="dropdown-content" id="active-dc">
+                        <a href="Beginner.html">Beginner</a>
+                        <a href="Intermediate.html">Intermediate</a>
+                        <a href="Extreme.html">Extreme</a>
+                    </div>
+                </li>
+            </ul>
+        </nav>
+
+        <main>
+            <section class="sec1">
+                <img class="bg-pic" src="https://cdn.d3o.com/media/2917/20210706_lefthnad_661_0327.jpg?width=1200&height=600&formt=webp&v=1dbb3a6bc9de8d0" alt="Hero background">
+                <div class="overlay"></div>
+                <div class="main-desc">
+                    <p class="top-text">Bike King Borders · Trail Network</p>
+                    <h1 class="desc-title">Ride the<br><span>Wild</span> Trails</h1>
+                    <p class="hero-desc">
+                        Hand-picked routes from smooth beginners' loops to gnarly enduro descents — rated, mapped, and ready to ride.
+                    </p>
+                    <div class="hero-btns">
+                        <a href="../BikeTrails.html" class="btn-solid">Browse All Trails</a>
+                        <a href="Beginner.html" class="btn-outline">Start Easy</a>
+                    </div>
+                </div>
+            </section>
+
+            <div class="stats-strip">
+                <div class="stat-item">
+                    <div class="stat-num">3</div>
+                    <div class="stat-lbl">Mapped Trails</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-num">243.7<small style="font-size:24px">Km</small></div>
+                    <div class="stat-lbl">Total Distance</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-num">3</div>
+                    <div class="stat-lbl">Difficulty Grades</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-num">11.7K</div>
+                    <div class="stat-lbl">Elevation Gain (m)</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-num">All</div>
+                    <div class="stat-lbl">Year Round Access</div>
+                </div>
+            </div>
+
+            <div class="filter-bar" id="trails">
+                <span class="filter-label">Filter:</span>
+                <a href="../BikeTrails.html#trails" class="filter-btn">All Trails</a>
+                <a href="Beginner.html#trails" class="filter-btn easy">EZ – Beginner</a>
+                <a href="Intermediate.html#trails" class="filter-btn medium">MID – Intermediate</a>
+                <a href="Extreme.html#trails" class="filter-btn hard" id="active-btn">HARD – Expert</a>
+            </div>
+
+            <section class="trails-section">
+                <h2 class="section-heading">OUR EXTREME TRAILS</h2>
+                <p class="section-sub">Pick your Trail. Clip in. Shred.</p>
+
+                <div class="trails-grid">
+
+                    <div class="trail-card">
+                        <img class="trail-card-img" src="https://img.redbull.com/images/c_crop,x_16,y_0,h_2848,w_4272/c_fill,w_2150,h_1428/q_auto:low,f_jpg/redbullcom/2017/08/22/ebb36376-77cc-478d-a8a5-7afc8204e00e/best-scottish-mtb-routes%3A-the-fisherfield-forest.jpg" alt="The Fisherfield Forest">
+                        <span class="ribbon hard">Extreme</span>
+                        <div class="trail-card-body">
+                            <h3 class="trail-card-name">The Fisherfield Forest</h3>
+                            <div class="trail-card-info">
+                                <span class="info"><strong>120 km</strong> Distance</span>
+                                <span class="info"><strong>2,210 m</strong> Gain</span>
+                                <span class="info"><strong>~5 hr</strong> Avg Time</span>
+                            </div>
+                            <p class="trail-card-desc">
+                                The route sacrifices nothing to trail quality either – the singletrack is superb and, combined with towering mountains and roaring rivers throughout, it is hard to beat as an remote riding location.
+                            </p>
+                            <a href="https://www.youtube.com/watch?v=T6QlEdgsnHw" target="_blank" class="trail-card-link">View Trail →</a>
+                        </div>
+                    </div>
+
+                    <div class="trail-card">
+                        <img class="trail-card-img" src="https://img.redbull.com/images/c_crop,x_16,y_0,h_2848,w_4272/c_fill,w_2150,h_1428/q_auto:low,f_jpg/redbullcom/2017/08/22/dc45052a-e36a-4be9-80e0-9d004cb379cd/best-scottish-mtb-routes%3A-the-west-highland-way.jpg" alt="The West Highland Way">
+                        <span class="ribbon hard">Extreme</span>
+                        <div class="trail-card-body">
+                            <h3 class="trail-card-name">The West Highland Way</h3>
+                            <div class="trail-card-info">
+                                <span class="info"><strong>100 km</strong> Distance</span>
+                                <span class="info"><strong>5,340 m</strong> Gain</span>
+                                <span class="info"><strong>~2-3 days</strong> Avg Time</span>
+                            </div>
+                            <p class="trail-card-desc">
+                                The route sacrifices nothing to trail quality either – the singletrack is superb and, combined with towering mountains and roaring rivers throughout, it is hard to beat as an remote riding location.
+                            </p>
+                            <a href="https://www.youtube.com/watch?v=hLJjxFHHUa8" target="_blank" class="trail-card-link">View Trail →</a>
+                        </div>
+                    </div>
+
+                    <div class="trail-card">
+                        <img class="trail-card-img" src="https://d2exd72xrrp1s7.cloudfront.net/www/xe/xembtij4syg2s2s97nsw6nwv403cfn4n-p208603042-full/17d9e186f8e?width=1440&crop=false&q=80&fmt=avif" alt="Tweed Valley ">
+                        <span class="ribbon hard">Extreme</span>
+                        <div class="trail-card-body">
+                            <h3 class="trail-card-name">Tweed Valley </h3>
+                            <div class="trail-card-info">
+                                <span class="info"><strong>23.7 km</strong> Distance</span>
+                                <span class="info"><strong>4,200 m</strong> Gain</span>
+                                <span class="info"><strong>~5 hr</strong> Avg Time</span>
+                            </div>
+                            <p class="trail-card-desc">
+                                In the heart of the Scottish Borders, the Tweed Valley has got to be Scotland’s MTB epicentre, home to the Glentress and Innerleithen trail centres and plenty of natural riding too.
+                            </p>
+                            <a href="https://www.youtube.com/watch?v=xPKRvsFGKs4" target="_blank" class="trail-card-link">View Trail →</a>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+            <div class="quote-band">
+                <p class="quote-text">
+                    The best views always come after the hardest climbs — every trail has a story waiting at the top.
+                </p>
+                <p class="quote-attr">— Bike King Borders, Trail Philosophy</p>
+            </div>
+
+        </main>
+
+        <footer>
+            <div class="footer-inner">
+                <div class="footer-brand">
+                    <img class="footer-logo" src="../imgz/logo.png" alt="Bike King Borders logo">
+                    <p class="footer-tagline">Ride farther. Ride smarter. Ride free.</p>
+                    <div class="footer-socials">
+                        <a href="https://www.facebook.com/bikingborders/" class="social-link">f</a>
+                        <a href="https://www.instagram.com/thekingontheroad/" class="social-link social-icons"><img src="../imgz/icons/ig.png" class="icon" alt="Instagram"></a>
+                        <a href="https://www.linkedin.com/" class="social-link">in</a>
+                        <a href="https://www.tiktok.com/" class="social-link social-icons"><img src="../imgz/icons/tk.png" class="icon" alt="TikTok"></a>
+                        <a href="https://x.com/" class="social-link">𝕏</a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3 class="footer-heading">Shop</h3>
+                    <ul>
+                        <li><a href="../Bikes.html">All Bikes</a></li>
+                        <li><a href="../KidsBikes.html">Kids Bikes</a></li>
+                        <li><a href="../Accessories.html">Accessories</a></li>
+                        <li><a href="../Components.html">Components</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3 class="footer-heading">Services</h3>
+                    <ul>
+                        <li><a href="../Servicing.html">Bike Servicing</a></li>
+                        <li><a href="../BikeTrails.html">Bike Trails</a></li>
+                        <li><a href="Beginner.html">Beginner Trails</a></li>
+                        <li><a href="Intermediate.html">Intermediate Trails</a></li>
+                        <li><a href="Extreme.html">Extreme Trails</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3 class="footer-heading">Help</h3>
+                    <ul>
+                        <li><a href="Servicing.html#for-contact">Contact Us</a></li>
+                        <li><a href="#">Delivery Info</a></li>
+                        <li><a href="#">Returns</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col footer-newsletter">
+                    <h2 class="footer-heading">Stay in the loop</h2>
+                    <p>Get the latest deals and trail tips straight to your inbox.</p>
+                    <form class="newsletter-form" onsubmit="return false;">
+                        <input type="email" placeholder="your@email.com" aria-label="Email address">
+                        <button type="submit">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Bike King Borders. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Use</a>
+                    <a href="#">Cookie Settings</a>
+                </div>
+            </div>
+        </footer>
+    </body>
+</html>

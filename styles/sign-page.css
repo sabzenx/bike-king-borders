@@ -1,0 +1,139 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: #10171f;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-family: "Red Rose", serif;
+}
+
+.auth-card {
+    width: 100%;
+    max-width: 450px;
+    background-color: #1a2330;
+    border: 2px dashed #547A95;
+    border-radius: 5px;
+    padding: 40px 36px;
+    box-shadow: 0px 2px 7px #364b63;
+}
+
+.brand {
+    font-family: "Metamorphous", serif;
+    font-size: 30px;
+    color: #C2A56D;
+    text-align: center;
+    letter-spacing: 0.1em;
+    margin: 0;
+}
+
+.line {
+    margin: 15px 0;
+    border: none;
+    border-top: 2px #364b63 dashed;
+}
+
+h1 {
+    font-family: "Metamorphous", serif;
+    font-size: 24px;
+    color: #E8EDF2;
+    margin: 16px 0 6px;
+}
+
+.sub {
+    font-size: 14px;
+    color: rgba(232, 237, 242, 0.4);
+    margin: 0 0 24px;
+}
+
+label {
+    display: inline-block;
+    font-size: 11px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: #547A95;
+    margin-bottom: 6px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+    width: 100%;
+    padding: 11px 14px;
+    background-color: #10171f;
+    border: 1.5px solid #2C3947;
+    color: #E8EDF2;
+    font-family: "Red Rose", serif;
+    font-size: 16px;
+    outline: none;
+    margin-bottom: 14px;
+    transition: border-color 0.2s;
+}
+
+input::placeholder {
+    color: #c2a66d65;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: #547A95;
+    color: #E8EDF2;
+    font-family: "Red Rose", serif;
+    font-size: 18px;
+    border: none;
+    cursor: pointer;
+    margin: 8px 0;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #C2A56D;
+    color: #10171f;
+}
+
+input.offers {
+    accent-color: #C2A56D;
+    cursor: pointer;
+    margin: 0 10px 0 2px;
+    vertical-align: middle;
+}
+
+.switch {
+    font-size: 13px;
+    color: rgba(232, 237, 242, 0.35);
+    text-align: center;
+    margin-top: 20px;
+}
+
+.switch a {
+    color: #547A95;
+    text-decoration: none;
+    font-size: 20px;
+    letter-spacing: 1px;
+    margin-left: 6px;
+}
+
+.switch a:hover {
+    color: #C2A56D;
+}
+
+.back {
+    margin-top: 20px;
+    font-size: 15px;
+    color: #547A95;
+    text-decoration: none;
+    display: block;
+    text-align: center;
+}
+
+.back:hover {
+    color: #C2A56D;
+}
